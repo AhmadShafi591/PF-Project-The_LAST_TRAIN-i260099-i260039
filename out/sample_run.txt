@@ -89,25 +89,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F4-R2 (Medical Room)
 Energy: 99  Time: 49  Score: 0
@@ -146,25 +127,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F4-R2 (Medical Room)
 Energy: 98  Time: 48  Score: 0
@@ -203,25 +165,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F4-R1 (First Aid Station)
 Energy: 95  Time: 46  Score: 0
@@ -261,25 +204,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F4-R1 (First Aid Station)
 Energy: 94  Time: 45  Score: 100
@@ -318,25 +242,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F5-R1 (Security Room)
 Energy: 92  Time: 44  Score: 100
@@ -380,25 +285,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F5-R1 (Security Room)
 Energy: 91  Time: 43  Score: 110
@@ -439,25 +325,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F5-R2 (Train Boarding Platform)
 Energy: 89  Time: 42  Score: 110
@@ -496,25 +363,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F5-R3 (Storage Room)
 Energy: 87  Time: 41  Score: 110
@@ -554,25 +402,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F5-R3 (Storage Room)
 Energy: 86  Time: 40  Score: 110
@@ -611,25 +440,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F5-R4 (Observation Deck)
 Energy: 83  Time: 38  Score: 110
@@ -669,25 +479,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F5-R4 (Observation Deck)
 Energy: 82  Time: 52  Score: 110
@@ -727,25 +518,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F4-R4 (Office)
 Energy: 78  Time: 49  Score: 110
@@ -784,25 +556,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F4-R3 (Maintenance Corridor)
 Energy: 76  Time: 48  Score: 110
@@ -844,25 +597,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F4-R3 (Maintenance Corridor)
 Energy: 75  Time: 47  Score: 120
@@ -902,25 +636,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F4-R4 (Office)
 Energy: 73  Time: 46  Score: 120
@@ -960,25 +675,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F2-R4 (Meeting Room)
 Energy: 69  Time: 43  Score: 120
@@ -1017,25 +713,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F2-R3 (Lab)
 Energy: 67  Time: 42  Score: 120
@@ -1075,25 +752,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F1-R2 (Reception)
 Energy: 63  Time: 39  Score: 120
@@ -1133,25 +791,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F1-R2 (Reception)
 Energy: 62  Time: 38  Score: 130
@@ -1190,25 +829,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F2-R2 (Archive)
 Energy: 58  Time: 35  Score: 130
@@ -1247,25 +867,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F2-R1 (Lounge)
 Energy: 56  Time: 34  Score: 130
@@ -1304,25 +905,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F3-R1 (Stairwell Annex)
 Energy: 54  Time: 33  Score: 130
@@ -1361,25 +943,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F3-R2 (Security Vestibule)
 Energy: 52  Time: 32  Score: 130
@@ -1423,25 +986,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F3-R2 (Security Vestibule)
 Energy: 51  Time: 31  Score: 140
@@ -1482,25 +1026,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F3-R2 (Security Vestibule)
 Energy: 50  Time: 30  Score: 140
@@ -1540,25 +1065,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F3-R3 (Animal Room)
 Energy: 47  Time: 28  Score: 140
@@ -1598,25 +1104,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F3-R3 (Animal Room)
 Energy: 46  Time: 27  Score: 240
@@ -1655,25 +1142,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F3-R4 (Control Room)
 Energy: 44  Time: 26  Score: 240
@@ -1715,25 +1183,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F3-R4 (Control Room)
 Energy: 43  Time: 25  Score: 260
@@ -1774,25 +1223,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F3-R4 (Control Room)
 Energy: 42  Time: 24  Score: 280
@@ -1832,25 +1262,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F3-R3 (Animal Room)
 Energy: 40  Time: 23  Score: 280
@@ -1889,25 +1300,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F3-R2 (Security Vestibule)
 Energy: 37  Time: 21  Score: 280
@@ -1947,25 +1339,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F3-R1 (Stairwell Annex)
 Energy: 35  Time: 20  Score: 280
@@ -2004,25 +1377,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F2-R1 (Lounge)
 Energy: 33  Time: 19  Score: 280
@@ -2061,25 +1415,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F2-R2 (Archive)
 Energy: 31  Time: 18  Score: 280
@@ -2118,25 +1453,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F2-R3 (Lab)
 Energy: 27  Time: 15  Score: 280
@@ -2176,25 +1492,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F2-R4 (Meeting Room)
 Energy: 25  Time: 14  Score: 280
@@ -2233,25 +1530,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F5-R4 (Observation Deck)
 Energy: 21  Time: 11  Score: 280
@@ -2290,25 +1568,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F5-R3 (Storage Room)
 Energy: 18  Time: 9  Score: 280
@@ -2347,25 +1606,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F5-R2 (Train Boarding Platform)
 Energy: 16  Time: 8  Score: 280
@@ -2404,25 +1644,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F5-R1 (Security Room)
 Energy: 14  Time: 7  Score: 280
@@ -2463,25 +1684,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F5-R1 (Security Room)
 Energy: 13  Time: 6  Score: 310
@@ -2522,25 +1724,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F5-R1 (Security Room)
 Energy: 12  Time: 5  Score: 320
@@ -2580,25 +1763,6 @@ S3 = Staircase connecting F4-R1 and F5-R1
 L1 = Lift 1 (Floors 1 and 2)
 LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 
-OBJECTS:
-
-< = Master Key 
-) = Energy Packs 
-\ = Emergency Toolkit 
-4 = Clue Digit 4 
-* = Fuse 
-~ = Cat 
-; = Control Panel 
-( = Lift Pass 
-! = Passenger 
-% = Medical Kit 
-$ = Emergency Access Card
-2 = Clue Digit 2
-7 = Clue Digit 7
-^ = Cabinet / Train Key
-@ = Cat Carrier 
-& = Observation Token 
-P = YOU
 ----------------------------------------
 Room: F5-R2 (Train Boarding Platform)
 Energy: 10  Time: 4  Score: 320
