@@ -52,7 +52,7 @@ void renderRoomDetails(int floor, int room, const char roomEntities[NUM_FLOORS][
     }
 }
 
-// drawing the building from building.txt line by line, player's room tag is 'P'
+// drawing the building from building.txt as it is, objects (item symbols + OBJECTS list) only on the very first call, player's room tag becomes P
 void renderAsciiBuilding(int playerFloor, int playerRoom){
     ifstream file("data/building.txt");
     if(!file){
@@ -61,11 +61,15 @@ void renderAsciiBuilding(int playerFloor, int playerRoom){
     }
 
     char line[MAX_LINE_LEN];
-    bool inMap = true;   // turns false at the first blank line (legend starts after it)
+    bool inMap = true;              // turns false at the first blank line (legend starts after it)
+    static bool firstTime = true;   // OBJECTS list is shown only when this is the first call
 
     cout << "\n";
     while(file.getline(line, MAX_LINE_LEN)){
         if(line[0] == '\0' || line[0] == '\r') inMap = false;
+
+        // after the first call, stop before the OBJECTS: list
+        if(!firstTime && !inMap && line[0] == 'O') break;
 
         if(inMap){
             for(int i = 0; line[i] != '\0'; i++){
@@ -85,8 +89,11 @@ void renderAsciiBuilding(int playerFloor, int playerRoom){
         cout << "\n";
     }
     file.close();
-    cout << "P = YOU" << endl;
+
+    if(firstTime) cout << "P = YOU" << endl;
+    firstTime = false;
 }
+
 // printing the checklist
 void renderObjectivesChecklist(const bool objectives[NUM_OBJECTIVES]){
     cout << endl << "OBJECTIVES: " << endl;
