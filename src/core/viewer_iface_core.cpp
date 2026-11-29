@@ -2,6 +2,7 @@
 #include "util.h"
 #include "level.h"
 #include<iostream>
+#include<fstream>
 using namespace std;
 
 // Terminal UI and dashboard rendering using primitive parameters
@@ -15,14 +16,6 @@ const char *roomNames[NUM_FLOORS][ROOMS_PER_FLOOR] = {
     {"Security Room", "Train Boarding Platform", "Storage Room", "Observation Deck"},
 };
 
-//link bw rooms
-const char buildingLinks[NUM_FLOORS][ROOMS_PER_FLOOR - 1] = {
-    {'W', '1', 'D'},
-    {'D', '1', 'D'},
-    {'L', 'W', 'D'},
-    {'W', '#', 'D'},
-    {'D', 'D', 'W'}
-};
 
 //checklist of tasks done
 const char* objectiveNames[NUM_OBJECTIVES - 2] = {"Master Key Collected", "Clue digit 4 found", "Clue Digit 2 found", "Clue digit 7 found", "Cabinet Unlocked", "Train Key collected", "Fuse Collected", "Fuse installed", "Lift Pass collected", "Lift 2 active", "Passenger Rescued", "Cat carrier collected", "Cat secured", "Train prepared"};
@@ -59,26 +52,41 @@ void renderRoomDetails(int floor, int room, const char roomEntities[NUM_FLOORS][
     }
 }
 
-// drawing the building with the top floor first to the bottom
+// drawing the building from building.txt line by line, player's room tag is 'P'
 void renderAsciiBuilding(int playerFloor, int playerRoom){
+    ifstream file("data/building.txt");
+    if(!file){
+        cout << "Could not open data/building.txt" << endl;
+        return;
+    }
+
+    char line[MAX_LINE_LEN];
+    bool inMap = true;   // turns false at the first blank line (legend starts after it)
+
     cout << "\n";
-    for(int f=NUM_FLOORS; f>=1; f--){
-        cout << "F" << f << "  ";
-        for(int r=1; r<=ROOMS_PER_FLOOR; r++){
-            if(f == playerFloor && r == playerRoom) cout << "[  P  ]";
-            else cout << "[F" << f << "-R" << r << "]";
-            if(r < ROOMS_PER_FLOOR) {
-                char link = buildingLinks[f-1][r-1];
-                if(link == '1') cout << " L1";
-                else cout << " " << link << " ";
+    while(file.getline(line, MAX_LINE_LEN)){
+        if(line[0] == '\0' || line[0] == '\r') inMap = false;
+
+        if(inMap){
+            for(int i = 0; line[i] != '\0'; i++){
+                if(line[i] == 'F' && line[i+1] == '0' + playerFloor && line[i+2] == '-' && line[i+3] == 'R' && line[i+4] == '0' + playerRoom){
+                    line[i]   = ' ';
+                    line[i+1] = ' ';
+                    line[i+2] = 'P';
+                    line[i+3] = ' ';
+                    line[i+4] = ' ';
+                }
             }
         }
-        cout << endl;
-    }
-    cout << "P = YOU  D = door  W=window  L=locked door  #=wall  L1=lift  1" << endl;
-    cout << "Stairs (room 1): F1-F2, F2-F3, F4-F5.  Lift 1 (rooms 2-3).  Lift 2 (room 4). "<< endl;
-}
 
+        for(int i = 0; line[i] != '\0'; i++){
+            if(line[i] != '\r') cout << line[i];
+        }
+        cout << "\n";
+    }
+    file.close();
+    cout << "P = YOU" << endl;
+}
 // printing the checklist
 void renderObjectivesChecklist(const bool objectives[NUM_OBJECTIVES]){
     cout << endl << "OBJECTIVES: " << endl;

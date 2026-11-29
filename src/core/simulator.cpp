@@ -334,6 +334,15 @@ void runSimulation(int& playerFloor, int& playerRoom, int& energy, int& time, in
     while(true) {
         renderAsciiBuilding(playerFloor, playerRoom);
         renderDashboard(playerFloor, playerRoom, energy, time, score, inventory, inventoryCount, emergencyTripsLeft);
+
+        //item in the current room
+        int roomCount = entityCounts[playerFloor-1][playerRoom-1];
+        if(roomCount==0) cout << "Nothing found in this room.";
+        for(int i=0; i < roomCount; i++){
+            char symbol = roomEntities[playerFloor - 1][playerRoom - 1][i];
+            cout << getEntityName(symbol) << " \"" << symbol << "\" found in this room" << endl;
+        }
+
         cout << "\n1.Move  2.Inspect  3.Collect  4.Use Item  5.Unlock cabinet\n6.Objectives  7.Save  0.Save & Quit" << endl;
         cout << "Choice: ";
         char choice = '0';
